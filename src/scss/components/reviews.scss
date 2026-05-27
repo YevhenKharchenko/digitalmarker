@@ -48,10 +48,9 @@
 }
 
 .reviews-slide {
-  background: #fbd8b2;
-  border: 2px solid #b56a35;
+  background: #56895e;
   border-radius: 16px;
-  padding: 14px;
+  padding: 16px;
   max-width: 300px;
 
   @include media(desktop) {
@@ -59,25 +58,19 @@
   }
 }
 
-.reviews-item-rating {
-  font-family: 'Fredoka', sans-serif;
-  font-weight: 500;
-  font-size: 24px;
-  line-height: 1.3;
-  color: #b56a35;
-  margin-bottom: 8px;
+.reviews-stars-img {
+  margin-bottom: 14px;
 
   @include media(desktop) {
-    font-size: 28px;
   }
 }
 
 .reviews-item-text {
-  font-family: 'Fredoka', sans-serif;
+  font-family: 'Albert Sans', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #5326a1;
+  color: #fff;
   margin-bottom: 8px;
 
   @include media(desktop) {
@@ -86,12 +79,12 @@
 }
 
 .reviews-item-name {
-  font-family: 'Fredoka', sans-serif;
-  font-weight: 500;
+  font-family: 'Albert Sans', sans-serif;
+  font-weight: 600;
   font-size: 18px;
   line-height: 1.5;
   text-align: right;
-  color: #5326a1;
+  color: #fbf2bb;
 
   @include media(desktop) {
     font-size: 20px;

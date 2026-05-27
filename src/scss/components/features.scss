@@ -28,28 +28,47 @@
 }
 
 .features-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.features-top-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 32px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 0;
+  }
+}
+
+.features-top-text-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.features-bottom-wrapper {
   display: flex;
   flex-direction: column;
   gap: 32px;
 
   @include media(desktop) {
-    flex-direction: row;
+    flex-direction: row-reverse;
     justify-content: space-between;
-  }
-}
-
-.features-text-wrapper {
-  @include media(desktop) {
-    max-width: 736px;
+    align-items: center;
   }
 }
 
 .features-list {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 16px;
 
   @include media(desktop) {
+    max-width: 544px;
   }
 }
 
@@ -59,11 +78,11 @@
 }
 
 .features-item-title {
-  font-family: 'Fredoka', sans-serif;
-  font-weight: 500;
+  font-family: 'Albert Sans', sans-serif;
+  font-weight: 600;
   font-size: 18px;
   line-height: 1.5;
-  color: #5326a1;
+  color: #071609;
   margin-bottom: 8px;
 
   @include media(desktop) {
@@ -72,11 +91,11 @@
 }
 
 .features-item-text {
-  font-family: 'Fredoka', sans-serif;
+  font-family: 'Albert Sans', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #5326a1;
+  color: #071609;
 
   @include media(desktop) {
     font-size: 18px;
@@ -88,7 +107,7 @@
   margin-right: auto;
 
   @include media(desktop) {
-    min-width: 339px;
+    min-width: 353px;
     margin: 0;
   }
 }
